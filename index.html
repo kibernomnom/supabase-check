@@ -1,0 +1,10 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Vulnerable demo</title>
+<script type="module">
+  // Replace with your demo project values.
+  const URL_ = "https://YOUR_PROJECT_REF.supabase.co";
+  const KEY = "YOUR_PUBLISHABLE_KEY";
+  import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+  createClient(URL_, KEY).from("customers").select("id").then(console.log);
+</script>
